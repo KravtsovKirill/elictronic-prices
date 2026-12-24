@@ -47,3 +47,4 @@ python dataset.py
 
 При публикации dataset.py объединяет записи SQLite и каталог data/apple.json в data/dataset.json. Рыночные цены Stok появляются в общем поиске и открываются внутри «Предложений». Фильтр продавцов учитывает магазинные предложения.
 
+#elictronic-prices
