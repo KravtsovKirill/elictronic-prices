@@ -1,0 +1,933 @@
+[
+  {
+    "title": "AirPods Max (2020)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2020/max",
+    "price": 45990,
+    "observed_at": "2026-12-02T00:43:47.851216+03:00"
+  },
+  {
+    "title": "AirPods 3 Magsafe (2021)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2021/3-magsafe",
+    "price": 13990,
+    "observed_at": "2026-12-02T00:43:47.758750+03:00"
+  },
+  {
+    "title": "AirPods 3 Lightning (2022)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2022/3-lightning",
+    "price": 10690,
+    "observed_at": "2026-12-02T00:43:47.861223+03:00"
+  },
+  {
+    "title": "AirPods Pro 2 Lightning (2022)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2022/pro-2-lightning",
+    "price": 12990,
+    "observed_at": "2026-12-02T00:43:50.621886+03:00"
+  },
+  {
+    "title": "AirPods Pro 2 USB‑C (2023)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2023/pro-2-usb-c",
+    "price": 19280,
+    "observed_at": "2026-12-02T00:43:50.651910+03:00"
+  },
+  {
+    "title": "AirPods 4 (2024)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2024/4",
+    "price": 11595,
+    "observed_at": "2026-12-02T00:43:50.608948+03:00"
+  },
+  {
+    "title": "AirPods 4 ANC (2024)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2024/4-anc",
+    "price": 14490,
+    "observed_at": "2026-12-02T00:43:55.591929+03:00"
+  },
+  {
+    "title": "AirPods Max USB‑C (2024)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2024/max-usb-c",
+    "price": 42990,
+    "observed_at": "2026-12-02T00:43:56.305333+03:00"
+  },
+  {
+    "title": "AirPods Pro 3 (2025)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2025/pro-3",
+    "price": 20990,
+    "observed_at": "2026-12-02T00:43:56.532719+03:00"
+  },
+  {
+    "title": "AirPods 5 (2026)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2026/5",
+    "price": 14400,
+    "observed_at": "2026-12-02T00:43:56.265507+03:00"
+  },
+  {
+    "title": "AirPods 5 Wireless Case (2026)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2026/5-wireless-case",
+    "price": null,
+    "observed_at": "2026-12-02T00:43:56.189982+03:00"
+  },
+  {
+    "title": "AirPods Max 2 (2026)",
+    "family": "airpods",
+    "url": "https://stok.io/apple/products/airpods/2026/max-2",
+    "price": 44990,
+    "observed_at": "2026-12-02T00:44:00.100402+03:00"
+  },
+  {
+    "title": "iMac M1 (2021)",
+    "family": "imac",
+    "url": "https://stok.io/apple/products/imac/2021/m1",
+    "price": 186990,
+    "observed_at": "2026-12-02T00:44:00.047453+03:00"
+  },
+  {
+    "title": "iMac M3 (2023)",
+    "family": "imac",
+    "url": "https://stok.io/apple/products/imac/2023/m3",
+    "price": 180990,
+    "observed_at": "2026-12-02T00:44:00.075193+03:00"
+  },
+  {
+    "title": "iMac M4 (2024)",
+    "family": "imac",
+    "url": "https://stok.io/apple/products/imac/2024/m4",
+    "price": 213990,
+    "observed_at": "2026-12-02T00:44:03.543602+03:00"
+  },
+  {
+    "title": "iPad Air A14 10.9″ (2020)",
+    "family": "ipad-air",
+    "url": "https://stok.io/apple/products/ipad-air/2020/a14/10.9",
+    "price": 60990,
+    "observed_at": "2026-12-02T00:44:03.474502+03:00"
+  },
+  {
+    "title": "iPad Air M1 10.9″ (2022)",
+    "family": "ipad-air",
+    "url": "https://stok.io/apple/products/ipad-air/2022/m1/10.9",
+    "price": 64200,
+    "observed_at": "2026-12-02T00:44:03.561288+03:00"
+  },
+  {
+    "title": "iPad Air M2 11″ (2024)",
+    "family": "ipad-air",
+    "url": "https://stok.io/apple/products/ipad-air/2024/m2/11",
+    "price": 79280,
+    "observed_at": "2026-12-02T00:44:03.492504+03:00"
+  },
+  {
+    "title": "iPad Air M2 13″ (2024)",
+    "family": "ipad-air",
+    "url": "https://stok.io/apple/products/ipad-air/2024/m2/13",
+    "price": 85990,
+    "observed_at": "2026-12-02T00:44:08.631392+03:00"
+  },
+  {
+    "title": "iPad Air M3 11″ (2025)",
+    "family": "ipad-air",
+    "url": "https://stok.io/apple/products/ipad-air/2025/m3/11",
+    "price": 81980,
+    "observed_at": "2026-12-02T00:44:08.520364+03:00"
+  },
+  {
+    "title": "iPad Air M3 13″ (2025)",
+    "family": "ipad-air",
+    "url": "https://stok.io/apple/products/ipad-air/2025/m3/13",
+    "price": 96990,
+    "observed_at": "2026-12-02T00:44:08.507791+03:00"
+  },
+  {
+    "title": "iPad Air M4 11″ (2026)",
+    "family": "ipad-air",
+    "url": "https://stok.io/apple/products/ipad-air/2026/m4/11",
+    "price": 85990,
+    "observed_at": "2026-12-02T00:44:08.493938+03:00"
+  },
+  {
+    "title": "iPad Air M4 13″ (2026)",
+    "family": "ipad-air",
+    "url": "https://stok.io/apple/products/ipad-air/2026/m4/13",
+    "price": 108289,
+    "observed_at": "2026-12-02T00:44:13.514706+03:00"
+  },
+  {
+    "title": "iPad mini A15 8.3″ (2021)",
+    "family": "ipad-mini",
+    "url": "https://stok.io/apple/products/ipad-mini/2021/a15/8.3",
+    "price": 51000,
+    "observed_at": "2026-12-02T00:44:13.434109+03:00"
+  },
+  {
+    "title": "iPad mini A17 Pro 8.3″ (2024)",
+    "family": "ipad-mini",
+    "url": "https://stok.io/apple/products/ipad-mini/2024/a17-pro/8.3",
+    "price": 65990,
+    "observed_at": "2026-12-02T00:44:13.409464+03:00"
+  },
+  {
+    "title": "iPad Pro A12Z 11″ (2020)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2020/a12z/11",
+    "price": 90490,
+    "observed_at": "2026-12-02T00:44:13.500861+03:00"
+  },
+  {
+    "title": "iPad Pro A12Z 12.9″ (2020)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2020/a12z/12.9",
+    "price": 113990,
+    "observed_at": "2026-12-02T00:44:17.632048+03:00"
+  },
+  {
+    "title": "iPad Pro M1 11″ (2021)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2021/m1/11",
+    "price": 95970,
+    "observed_at": "2026-12-02T00:44:17.844865+03:00"
+  },
+  {
+    "title": "iPad Pro M1 12.9″ (2021)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2021/m1/12.9",
+    "price": 113790,
+    "observed_at": "2026-12-02T00:44:17.585796+03:00"
+  },
+  {
+    "title": "iPad Pro M2 11″ (2022)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2022/m2/11",
+    "price": 105090,
+    "observed_at": "2026-12-02T00:44:20.636345+03:00"
+  },
+  {
+    "title": "iPad Pro M2 12.9″ (2022)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2022/m2/12.9",
+    "price": 137000,
+    "observed_at": "2026-12-02T00:44:20.763284+03:00"
+  },
+  {
+    "title": "iPad Pro M4 11″ (2024)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2024/m4/11",
+    "price": 115990,
+    "observed_at": "2026-12-02T00:44:20.671255+03:00"
+  },
+  {
+    "title": "iPad Pro M4 13″ (2024)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2024/m4/13",
+    "price": 129990,
+    "observed_at": "2026-12-02T00:44:20.778337+03:00"
+  },
+  {
+    "title": "iPad Pro M5 11″ (2025)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2025/m5/11",
+    "price": 138545,
+    "observed_at": "2026-12-02T00:44:24.311721+03:00"
+  },
+  {
+    "title": "iPad Pro M5 13″ (2025)",
+    "family": "ipad-pro",
+    "url": "https://stok.io/apple/products/ipad-pro/2025/m5/13",
+    "price": 150490,
+    "observed_at": "2026-12-02T00:44:24.266242+03:00"
+  },
+  {
+    "title": "iPad A12 10.2″ (2020)",
+    "family": "ipad",
+    "url": "https://stok.io/apple/products/ipad/2020/a12/10.2",
+    "price": 47061,
+    "observed_at": "2026-12-02T00:44:24.447661+03:00"
+  },
+  {
+    "title": "iPad A13 10.2″ (2021)",
+    "family": "ipad",
+    "url": "https://stok.io/apple/products/ipad/2021/a13/10.2",
+    "price": 36280,
+    "observed_at": "2026-12-02T00:44:27.559228+03:00"
+  },
+  {
+    "title": "iPad A14 10.9″ (2022)",
+    "family": "ipad",
+    "url": "https://stok.io/apple/products/ipad/2022/a14/10.9",
+    "price": 42999,
+    "observed_at": "2026-12-02T00:44:27.532648+03:00"
+  },
+  {
+    "title": "iPad A16 11″ (2025)",
+    "family": "ipad",
+    "url": "https://stok.io/apple/products/ipad/2025/a16/11",
+    "price": 52990,
+    "observed_at": "2026-12-02T00:44:27.560497+03:00"
+  },
+  {
+    "title": "iPhone 12 (2020)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2020/12",
+    "price": 39290,
+    "observed_at": "2026-12-02T00:44:30.640819+03:00"
+  },
+  {
+    "title": "iPhone 12 Mini (2020)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2020/12-mini",
+    "price": 23490,
+    "observed_at": "2026-12-02T00:44:30.648494+03:00"
+  },
+  {
+    "title": "iPhone 12 Pro (2020)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2020/12-pro",
+    "price": 29990,
+    "observed_at": "2026-12-02T00:44:30.551227+03:00"
+  },
+  {
+    "title": "iPhone 12 Pro Max (2020)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2020/12-pro-max",
+    "price": 32990,
+    "observed_at": "2026-12-02T00:44:30.614775+03:00"
+  },
+  {
+    "title": "iPhone SE 2 (2020)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2020/se-2",
+    "price": 49490,
+    "observed_at": "2026-12-02T00:44:35.536433+03:00"
+  },
+  {
+    "title": "iPhone 13 (2021)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2021/13",
+    "price": 52490,
+    "observed_at": "2026-12-02T00:44:35.466676+03:00"
+  },
+  {
+    "title": "iPhone 13 Mini (2021)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2021/13-mini",
+    "price": 77950,
+    "observed_at": "2026-12-02T00:44:35.510412+03:00"
+  },
+  {
+    "title": "iPhone 13 Pro (2021)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2021/13-pro",
+    "price": 42995,
+    "observed_at": "2026-12-02T00:44:35.538067+03:00"
+  },
+  {
+    "title": "iPhone 13 Pro Max (2021)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2021/13-pro-max",
+    "price": 49887,
+    "observed_at": "2026-12-02T00:44:38.928925+03:00"
+  },
+  {
+    "title": "iPhone 14 (2022)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2022/14",
+    "price": 54490,
+    "observed_at": "2026-12-02T00:44:39.510999+03:00"
+  },
+  {
+    "title": "iPhone 14 Plus (2022)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2022/14-plus",
+    "price": 59990,
+    "observed_at": "2026-12-02T00:44:39.004950+03:00"
+  },
+  {
+    "title": "iPhone 14 Pro (2022)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2022/14-pro",
+    "price": 72990,
+    "observed_at": "2026-12-02T00:44:42.379798+03:00"
+  },
+  {
+    "title": "iPhone 14 Pro Max (2022)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2022/14-pro-max",
+    "price": 80990,
+    "observed_at": "2026-12-02T00:44:42.189281+03:00"
+  },
+  {
+    "title": "iPhone SE 3 (2022)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2022/se-3",
+    "price": 35135,
+    "observed_at": "2026-12-02T00:44:42.152048+03:00"
+  },
+  {
+    "title": "iPhone 15 (2023)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2023/15",
+    "price": 61990,
+    "observed_at": "2026-12-02T00:44:42.495235+03:00"
+  },
+  {
+    "title": "iPhone 15 Plus (2023)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2023/15-plus",
+    "price": 63990,
+    "observed_at": "2026-12-02T00:44:46.882481+03:00"
+  },
+  {
+    "title": "iPhone 15 Pro (2023)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2023/15-pro",
+    "price": 95990,
+    "observed_at": "2026-12-02T00:44:47.032933+03:00"
+  },
+  {
+    "title": "iPhone 15 Pro Max (2023)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2023/15-pro-max",
+    "price": 97990,
+    "observed_at": "2026-12-02T00:44:46.903366+03:00"
+  },
+  {
+    "title": "iPhone 16 (2024)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2024/16",
+    "price": 70990,
+    "observed_at": "2026-12-02T00:44:47.002361+03:00"
+  },
+  {
+    "title": "iPhone 16 Plus (2024)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2024/16-plus",
+    "price": 77500,
+    "observed_at": "2026-12-02T00:44:51.608996+03:00"
+  },
+  {
+    "title": "iPhone 16 Pro (2024)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2024/16-pro",
+    "price": 106480,
+    "observed_at": "2026-12-02T00:44:51.495864+03:00"
+  },
+  {
+    "title": "iPhone 16 Pro Max (2024)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2024/16-pro-max",
+    "price": 113090,
+    "observed_at": "2026-12-02T00:44:51.581420+03:00"
+  },
+  {
+    "title": "iPhone 16e (2025)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2025/16e",
+    "price": 56690,
+    "observed_at": "2026-12-02T00:44:53.656511+03:00"
+  },
+  {
+    "title": "iPhone 17 (2025)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2025/17",
+    "price": 85990,
+    "observed_at": "2026-12-02T00:44:53.882078+03:00"
+  },
+  {
+    "title": "iPhone 17 Pro (2025)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2025/17-pro",
+    "price": 121480,
+    "observed_at": "2026-12-02T00:44:54.471528+03:00"
+  },
+  {
+    "title": "iPhone 17 Pro Max (2025)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2025/17-pro-max",
+    "price": 138450,
+    "observed_at": "2026-12-02T00:44:57.029365+03:00"
+  },
+  {
+    "title": "iPhone Air (2025)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2025/air",
+    "price": 86990,
+    "observed_at": "2026-12-02T00:44:57.047155+03:00"
+  },
+  {
+    "title": "iPhone 17e (2026)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2026/17e",
+    "price": 68189,
+    "observed_at": "2026-12-02T00:44:57.382872+03:00"
+  },
+  {
+    "title": "iPhone 18 Pro (2026)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2026/18-pro",
+    "price": 159290,
+    "observed_at": "2026-12-02T00:45:00.704840+03:00"
+  },
+  {
+    "title": "iPhone 18 Pro Max (2026)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2026/18-pro-max",
+    "price": 170990,
+    "observed_at": "2026-12-02T00:45:00.896693+03:00"
+  },
+  {
+    "title": "iPhone Duo (2026)",
+    "family": "iphone",
+    "url": "https://stok.io/apple/products/iphone/2026/duo",
+    "price": 264990,
+    "observed_at": "2026-12-02T00:45:00.841990+03:00"
+  },
+  {
+    "title": "Mac mini M1 (2020)",
+    "family": "mac-mini",
+    "url": "https://stok.io/apple/products/mac-mini/2020/m1",
+    "price": 90090,
+    "observed_at": "2026-12-02T00:45:00.796786+03:00"
+  },
+  {
+    "title": "Mac mini M2 (2023)",
+    "family": "mac-mini",
+    "url": "https://stok.io/apple/products/mac-mini/2023/m2",
+    "price": 59990,
+    "observed_at": "2026-12-02T00:45:06.110208+03:00"
+  },
+  {
+    "title": "Mac mini M2 Pro (2023)",
+    "family": "mac-mini",
+    "url": "https://stok.io/apple/products/mac-mini/2023/m2-pro",
+    "price": 87225,
+    "observed_at": "2026-12-02T00:45:06.109160+03:00"
+  },
+  {
+    "title": "Mac mini M4 (2024)",
+    "family": "mac-mini",
+    "url": "https://stok.io/apple/products/mac-mini/2024/m4",
+    "price": 88990,
+    "observed_at": "2026-12-02T00:45:06.121301+03:00"
+  },
+  {
+    "title": "Mac mini M4 Pro (2024)",
+    "family": "mac-mini",
+    "url": "https://stok.io/apple/products/mac-mini/2024/m4-pro",
+    "price": 240990,
+    "observed_at": "2026-12-02T00:45:06.222197+03:00"
+  },
+  {
+    "title": "Mac Pro M2 Ultra (2023)",
+    "family": "mac-pro",
+    "url": "https://stok.io/apple/products/mac-pro/2023/m2-ultra",
+    "price": 1000572,
+    "observed_at": "2026-12-02T00:45:12.610427+03:00"
+  },
+  {
+    "title": "Mac Studio M1 Max (2022)",
+    "family": "mac-studio",
+    "url": "https://stok.io/apple/products/mac-studio/2022/m1-max",
+    "price": 185000,
+    "observed_at": "2026-12-02T00:45:12.583954+03:00"
+  },
+  {
+    "title": "Mac Studio M1 Ultra (2022)",
+    "family": "mac-studio",
+    "url": "https://stok.io/apple/products/mac-studio/2022/m1-ultra",
+    "price": 429990,
+    "observed_at": "2026-12-02T00:45:12.611418+03:00"
+  },
+  {
+    "title": "Mac Studio M2 Max (2023)",
+    "family": "mac-studio",
+    "url": "https://stok.io/apple/products/mac-studio/2023/m2-max",
+    "price": 224990,
+    "observed_at": "2026-12-02T00:45:12.679823+03:00"
+  },
+  {
+    "title": "Mac Studio M2 Ultra (2023)",
+    "family": "mac-studio",
+    "url": "https://stok.io/apple/products/mac-studio/2023/m2-ultra",
+    "price": 647990,
+    "observed_at": "2026-12-02T00:45:16.906494+03:00"
+  },
+  {
+    "title": "Mac Studio M3 Ultra (2025)",
+    "family": "mac-studio",
+    "url": "https://stok.io/apple/products/mac-studio/2025/m3-ultra",
+    "price": 1000000,
+    "observed_at": "2026-12-02T00:45:16.893953+03:00"
+  },
+  {
+    "title": "Mac Studio M4 Max (2025)",
+    "family": "mac-studio",
+    "url": "https://stok.io/apple/products/mac-studio/2025/m4-max",
+    "price": 320990,
+    "observed_at": "2026-12-02T00:45:16.818204+03:00"
+  },
+  {
+    "title": "Mac Studio M5 Max (2026)",
+    "family": "mac-studio",
+    "url": "https://stok.io/apple/products/mac-studio/2026/m5-max",
+    "price": 399990,
+    "observed_at": "2026-12-02T00:45:16.809525+03:00"
+  },
+  {
+    "title": "Mac Studio M5 Ultra (2026)",
+    "family": "mac-studio",
+    "url": "https://stok.io/apple/products/mac-studio/2026/m5-ultra",
+    "price": 1650000,
+    "observed_at": "2026-12-02T00:45:20.202300+03:00"
+  },
+  {
+    "title": "MacBook Air M1 13″ (2020)",
+    "family": "macbook-air",
+    "url": "https://stok.io/apple/products/macbook-air/2020/m1/13",
+    "price": 110990,
+    "observed_at": "2026-12-02T00:45:20.293919+03:00"
+  },
+  {
+    "title": "MacBook Air M2 13″ (2022)",
+    "family": "macbook-air",
+    "url": "https://stok.io/apple/products/macbook-air/2022/m2/13",
+    "price": 219400,
+    "observed_at": "2026-12-02T00:45:20.143636+03:00"
+  },
+  {
+    "title": "MacBook Air M2 15″ (2023)",
+    "family": "macbook-air",
+    "url": "https://stok.io/apple/products/macbook-air/2023/m2/15",
+    "price": 140836,
+    "observed_at": "2026-12-02T00:45:23.664144+03:00"
+  },
+  {
+    "title": "MacBook Air M3 13″ (2024)",
+    "family": "macbook-air",
+    "url": "https://stok.io/apple/products/macbook-air/2024/m3/13",
+    "price": 106469,
+    "observed_at": "2026-12-02T00:45:23.653088+03:00"
+  },
+  {
+    "title": "MacBook Air M3 15″ (2024)",
+    "family": "macbook-air",
+    "url": "https://stok.io/apple/products/macbook-air/2024/m3/15",
+    "price": 122467,
+    "observed_at": "2026-12-02T00:45:23.675958+03:00"
+  },
+  {
+    "title": "MacBook Air M4 13″ (2025)",
+    "family": "macbook-air",
+    "url": "https://stok.io/apple/products/macbook-air/2025/m4/13",
+    "price": 141100,
+    "observed_at": "2026-12-02T00:45:23.864254+03:00"
+  },
+  {
+    "title": "MacBook Air M4 15″ (2025)",
+    "family": "macbook-air",
+    "url": "https://stok.io/apple/products/macbook-air/2025/m4/15",
+    "price": 142990,
+    "observed_at": "2026-12-02T00:45:27.991312+03:00"
+  },
+  {
+    "title": "MacBook Air M5 13″ (2026)",
+    "family": "macbook-air",
+    "url": "https://stok.io/apple/products/macbook-air/2026/m5/13",
+    "price": 146920,
+    "observed_at": "2026-12-02T00:45:27.864170+03:00"
+  },
+  {
+    "title": "MacBook Air M5 15″ (2026)",
+    "family": "macbook-air",
+    "url": "https://stok.io/apple/products/macbook-air/2026/m5/15",
+    "price": 171166,
+    "observed_at": "2026-12-02T00:45:27.957611+03:00"
+  },
+  {
+    "title": "MacBook Neo A18 Pro 13″ (2026)",
+    "family": "macbook-neo",
+    "url": "https://stok.io/apple/products/macbook-neo/2026/a18-pro/13",
+    "price": 72990,
+    "observed_at": "2026-12-02T00:45:27.840785+03:00"
+  },
+  {
+    "title": "MacBook Pro M1 13″ (2020)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2020/m1/13",
+    "price": 208164,
+    "observed_at": "2026-12-02T00:45:32.245063+03:00"
+  },
+  {
+    "title": "MacBook Pro M1 Max 14″ (2021)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2021/m1-max/14",
+    "price": 220990,
+    "observed_at": "2026-12-02T00:45:32.389993+03:00"
+  },
+  {
+    "title": "MacBook Pro M1 Max 16″ (2021)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2021/m1-max/16",
+    "price": 214000,
+    "observed_at": "2026-12-02T00:45:32.281442+03:00"
+  },
+  {
+    "title": "MacBook Pro M1 Pro 14″ (2021)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2021/m1-pro/14",
+    "price": 180990,
+    "observed_at": "2026-12-02T00:45:32.099878+03:00"
+  },
+  {
+    "title": "MacBook Pro M1 Pro 16″ (2021)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2021/m1-pro/16",
+    "price": 193990,
+    "observed_at": "2026-12-02T00:45:36.480041+03:00"
+  },
+  {
+    "title": "MacBook Pro M2 13″ (2022)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2022/m2/13",
+    "price": 139990,
+    "observed_at": "2026-12-02T00:45:36.375581+03:00"
+  },
+  {
+    "title": "MacBook Pro M2 Max 14″ (2023)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2023/m2-max/14",
+    "price": 332990,
+    "observed_at": "2026-12-02T00:45:36.386504+03:00"
+  },
+  {
+    "title": "MacBook Pro M2 Max 16″ (2023)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2023/m2-max/16",
+    "price": 387990,
+    "observed_at": "2026-12-02T00:45:36.490054+03:00"
+  },
+  {
+    "title": "MacBook Pro M2 Pro 14″ (2023)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2023/m2-pro/14",
+    "price": 230990,
+    "observed_at": "2026-12-02T00:45:39.930568+03:00"
+  },
+  {
+    "title": "MacBook Pro M2 Pro 16″ (2023)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2023/m2-pro/16",
+    "price": 235400,
+    "observed_at": "2026-12-02T00:45:39.993690+03:00"
+  },
+  {
+    "title": "MacBook Pro M3 Max 14″ (2023)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2023/m3-max/14",
+    "price": 321990,
+    "observed_at": "2026-12-02T00:45:39.961039+03:00"
+  },
+  {
+    "title": "MacBook Pro M3 Max 16″ (2023)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2023/m3-max/16",
+    "price": 310990,
+    "observed_at": "2026-12-02T00:45:39.946322+03:00"
+  },
+  {
+    "title": "MacBook Pro M3 Pro 14″ (2023)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2023/m3-pro/14",
+    "price": 146900,
+    "observed_at": "2026-12-02T00:45:44.174059+03:00"
+  },
+  {
+    "title": "MacBook Pro M3 Pro 16″ (2023)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2023/m3-pro/16",
+    "price": 237790,
+    "observed_at": "2026-12-02T00:45:44.157927+03:00"
+  },
+  {
+    "title": "MacBook Pro M3 14″ (2023)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2023/m3/14",
+    "price": 120290,
+    "observed_at": "2026-12-02T00:45:44.216719+03:00"
+  },
+  {
+    "title": "MacBook Pro M4 Max 14″ (2024)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2024/m4-max/14",
+    "price": 639494,
+    "observed_at": "2026-12-02T00:45:44.139815+03:00"
+  },
+  {
+    "title": "MacBook Pro M4 Max 16″ (2024)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2024/m4-max/16",
+    "price": 340390,
+    "observed_at": "2026-12-02T00:45:48.150684+03:00"
+  },
+  {
+    "title": "MacBook Pro M4 Pro 14″ (2024)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2024/m4-pro/14",
+    "price": 212990,
+    "observed_at": "2026-12-02T00:45:48.151993+03:00"
+  },
+  {
+    "title": "MacBook Pro M4 Pro 16″ (2024)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2024/m4-pro/16",
+    "price": 257990,
+    "observed_at": "2026-12-02T00:45:48.223576+03:00"
+  },
+  {
+    "title": "MacBook Pro M4 14″ (2024)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2024/m4/14",
+    "price": 159990,
+    "observed_at": "2026-12-02T00:45:48.124210+03:00"
+  },
+  {
+    "title": "MacBook Pro M5 14″ (2025)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2025/m5/14",
+    "price": 187990,
+    "observed_at": "2026-12-02T00:45:51.790282+03:00"
+  },
+  {
+    "title": "MacBook Pro M5 Max 14″ (2026)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2026/m5-max/14",
+    "price": 379936,
+    "observed_at": "2026-12-02T00:45:51.779767+03:00"
+  },
+  {
+    "title": "MacBook Pro M5 Max 16″ (2026)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2026/m5-max/16",
+    "price": 450980,
+    "observed_at": "2026-12-02T00:45:51.770914+03:00"
+  },
+  {
+    "title": "MacBook Pro M5 Pro 14″ (2026)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2026/m5-pro/14",
+    "price": 250290,
+    "observed_at": "2026-12-02T00:45:55.832682+03:00"
+  },
+  {
+    "title": "MacBook Pro M5 Pro 16″ (2026)",
+    "family": "macbook-pro",
+    "url": "https://stok.io/apple/products/macbook-pro/2026/m5-pro/16",
+    "price": 330290,
+    "observed_at": "2026-12-02T00:45:55.936965+03:00"
+  },
+  {
+    "title": "Apple Watch SE (2020)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2020/se",
+    "price": 13761,
+    "observed_at": "2026-12-02T00:45:55.805219+03:00"
+  },
+  {
+    "title": "Apple Watch Series 6 (2020)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2020/series-6",
+    "price": 33990,
+    "observed_at": "2026-12-02T00:45:55.946890+03:00"
+  },
+  {
+    "title": "Apple Watch Series 7 (2021)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2021/series-7",
+    "price": 36990,
+    "observed_at": "2026-12-02T00:45:59.404779+03:00"
+  },
+  {
+    "title": "Apple Watch SE 2 (2022)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2022/se-2",
+    "price": 23480,
+    "observed_at": "2026-12-02T00:45:59.420332+03:00"
+  },
+  {
+    "title": "Apple Watch Series 8 (2022)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2022/series-8",
+    "price": 40468,
+    "observed_at": "2026-12-02T00:45:59.272160+03:00"
+  },
+  {
+    "title": "Apple Watch Ultra (2022)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2022/ultra",
+    "price": 70387,
+    "observed_at": "2026-12-02T00:46:02.047151+03:00"
+  },
+  {
+    "title": "Apple Watch Series 9 (2023)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2023/series-9",
+    "price": 38510,
+    "observed_at": "2026-12-02T00:46:02.202034+03:00"
+  },
+  {
+    "title": "Apple Watch Ultra 2 (2023)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2023/ultra-2",
+    "price": 72990,
+    "observed_at": "2026-12-02T00:46:02.193208+03:00"
+  },
+  {
+    "title": "Apple Watch Series 10 (2024)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2024/series-10",
+    "price": 31990,
+    "observed_at": "2026-12-02T00:46:05.215766+03:00"
+  },
+  {
+    "title": "Apple Watch SE 3 (2025)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2025/se-3",
+    "price": 23990,
+    "observed_at": "2026-12-02T00:46:05.225734+03:00"
+  },
+  {
+    "title": "Apple Watch Series 11 (2025)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2025/series-11",
+    "price": 35261,
+    "observed_at": "2026-12-02T00:46:05.238262+03:00"
+  },
+  {
+    "title": "Apple Watch Ultra 3 (2025)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2025/ultra-3",
+    "price": 64650,
+    "observed_at": "2026-12-02T00:46:11.863815+03:00"
+  },
+  {
+    "title": "Apple Watch Series 12 (2026)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2026/series-12",
+    "price": 76990,
+    "observed_at": "2026-12-02T00:46:11.859441+03:00"
+  },
+  {
+    "title": "Apple Watch Ultra 4 (2026)",
+    "family": "watch",
+    "url": "https://stok.io/apple/products/watch/2026/ultra-4",
+    "price": 85990,
+    "observed_at": "2026-12-02T00:46:11.876456+03:00"
+  }
+]

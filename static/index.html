@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Цены на электронику</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head><body>
+<header><div class="wrap"><h1>Цены на электронику</h1></div></header>
+<main class="wrap">
+<nav aria-label="Разделы"><button data-panel="offers" aria-pressed="true">Предложения</button><button data-panel="forecast" aria-pressed="false">Прогноз цены</button></nav>
+<p id="status" role="status"></p>
+<section id="offers" class="panel">
+<form id="filters">
+<div class="catalog-tools">
+<label class="product-search">Поиск товара<input id="search" type="search" placeholder="Например, Galaxy S26 или MSI Prestige"></label>
+<label>Где продаётся<select id="channel"></select></label>
+<label class="toggle"><input id="multi" type="checkbox"> От двух продавцов</label>
+<button type="reset">Сбросить</button>
+</div>
+<p id="count" role="status"></p>
+<div id="list" class="table-wrap"><table class="catalog"><thead><tr>
+<th scope="col">Товар</th>
+<th scope="col">Цена<div class="price-range"><input id="lower" type="number" min="0" placeholder="От, ₽" aria-label="Минимальная цена"><input id="upper" type="number" min="0" placeholder="До, ₽" aria-label="Максимальная цена"></div></th>
+<th scope="col">Продавец<select id="seller" aria-label="Фильтр по продавцу"></select></th>
+<th scope="col">Дата<select id="day" aria-label="Дата наблюдения"></select></th>
+</tr></thead><tbody id="catalogRows"></tbody></table></div>
+<p id="empty" hidden>Подходящих предложений нет. Измените фильтры.</p>
+</form>
+<section id="productHistory" hidden><h2 id="productTitle"></h2><button id="closeHistory">Закрыть</button><p id="observedPrice"></p><h3 id="estimateTitle">Прогноз минимальной цены</h3><div id="retailPrediction"></div><p id="retailNote"></p><h3>Все продавцы этой конфигурации за выбранную дату</h3><div id="matched"></div><h3>Минимальная цена по дням</h3><div id="minima"></div></section>
+</section>
+<section id="forecast" class="panel" hidden>
+<div class="card filters"><label>Поиск товара<input id="forecastSearch" type="search" placeholder="Например, iPad Air или MacBook"></label><label>Категория<select id="group"></select></label></div>
+<div id="forecastList"></div>
+<section id="forecastDetail" hidden><h2 id="forecastTitle"></h2><button id="closeForecast">Закрыть</button><h3>Прогноз рыночной цены</h3><p id="asof"></p><div id="predictions"></div>
+<div class="card chart-box"><canvas id="chart" role="img" aria-label="История цены и итоговый прогноз"></canvas></div>
+<details><summary>История цен</summary><div id="history"></div></details></section>
+</section>
+</main></body></html>
